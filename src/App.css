@@ -1,0 +1,206 @@
+/* App.css */
+:root {
+  --bg-color: #8fa6b2; /* Background from image_39032e.png */
+  --glass-bg: rgba(255, 255, 255, 0.45);
+  --white-row: rgba(255, 255, 255, 0.9);
+}
+
+body {
+  background-color: var(--bg-color);
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: #333;
+}
+
+.main-layout {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Frosted Glass Container */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+/* Search Bar Specific Glass */
+.search-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+}
+
+.search-input {
+  background: white;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 20px;
+  width: 350px;
+}
+
+.btn-new-task {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Task Rows */
+.task-row {
+  background: white;
+  border-radius: 12px;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+/* Priority Pill Colors */
+.pill {
+  padding: 4px 20px;
+  border-radius: 50px;
+  font-size: 14px;
+  color: white;
+}
+.high { background: #ff6b6b; }
+.medium { background: #ffb800; }
+.low { background: #1da1f2; }
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  width: 400px;
+  padding: 30px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.modal-content form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.modal-content input, .modal-content select {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: white;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn-save {
+  background: black;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.btn-cancel {
+  background: transparent;
+  color: #555;
+  border: none;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* App.css */
+
+.modal-content input, 
+.modal-content select {
+  padding: 12px;
+  border-radius: 10px;
+  /* Change from white to a light gray/tinted background */
+  background: rgba(255, 255, 255, 0.8); 
+  /* Add a defined border so the input shape is visible */
+  border: 1px solid #cbd5e1; 
+  width: 100%;
+  font-family: inherit;
+  color: #1e293b;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+/* Make the input stand out when you're typing */
+.modal-content input:focus, 
+.modal-content select:focus {
+  background: #ffffff;
+  border-color: #ff6b6b; /* Tasktik red accent */
+  box-shadow: 0 0 0 4px rgba(255, 107, 107, 0.1);
+}
+
+/* Placeholder styling to ensure it's visible but subtle */
+.modal-content input::placeholder {
+  color: #94a3b8;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* App.css */
+
+.date-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.date-input-wrapper input {
+  width: 100%;
+  padding-right: 40px !important;
+}
+
+
+.calendar-icon {
+  position: absolute;
+  right: 12px; /* Pins it to the right */
+  top: 50%;    /* Centers it vertically */
+  transform: translateY(-50%); /* Perfectly aligns the center */
+  pointer-events: none; /* Allows user to click "through" the icon to open the picker */
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+}
+
+.modal-content form .input-group {
+  margin-bottom: 16px;
+  width: 100%;
+}
